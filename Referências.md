@@ -10,7 +10,9 @@ CROCKFORD, D. O Melhor do Javascript. São Paulo: Editora Novatec, 2012.
 
 ENGELBRECHT, A. M.; DILERMANDO, P. J.; NAKAMITI, G. S.; BIANCHI, F. Algoritmos
 e Programação de Computadores. Rio de Janeiro: Editora Campus, 2012.
+
 FARREL, J. Lógica e Design de Programação. São Paulo: Editora Cengage, 2010.
+
 HOSTINS, H. A.; RAABE, L. A. Auxiliando a Aprendizagem de Algoritmos com a Ferramenta
 Webportugol. XV WEI - Workshop sobre Educação em Computação, [S.l.],
 2007.

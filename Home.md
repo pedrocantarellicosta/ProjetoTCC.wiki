@@ -1,3 +1,6 @@
+# Noxus : Ferramenta de Auxilio ao Ensino de Logica de Programação
+
+
 1. # Introdução
 Lógica de programação é uma disciplina que é considerada a mais importante dos
 cursos da área da computação (SEDGEWICK; K.WAYNE, 2011). Sendo uma cadeira
